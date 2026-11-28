@@ -1,2 +1,0 @@
-- [La vigencia de la teoría de la computación](261113.pdf)
-- [¿Qué cuesta la inteligencia artificial?](261023.pdf)
