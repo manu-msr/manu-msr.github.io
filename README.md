@@ -27,8 +27,7 @@ email: manuel.soto@uacm.edu.mx
 
 ## Research Projects
 
-*[SAJA - Situated Algorithmic Justice Assessment](https://manu-msr.github.io/SAJA)*   
-A research project on situated, community-grounded evaluation of artificial intelligence systems, focusing on algorithmic justice and the sociotechnical conditions of AI development and deployment.
+[SAJA - Situated Algorithmic Justice Assessment](https://manu-msr.github.io/SAJA)
 
 ## Teaching
 Courses are taught in Spanish.
