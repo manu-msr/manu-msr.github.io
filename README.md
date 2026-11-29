@@ -27,7 +27,7 @@ email: manuel.soto@uacm.edu.mx
 
 ## Research Projects
 
-[SAJA - Situated Algorithmic Justice Assessment](https://manu-msr.github.io/SAJA)
+- [SAJA - Situated Algorithmic Justice Assessment](https://manu-msr.github.io/SAJA)
 
 ## Teaching
 Courses are taught in Spanish.
