@@ -1,5 +1,6 @@
 ## Current Students
 
+- Adrián Bonilla Ruiz
 - Leslie Paola Sánchez Victoria
 - Axel Casas Espinoza
 - Victor Manuel Barbosa Martínez
