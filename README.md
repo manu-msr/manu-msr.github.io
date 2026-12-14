@@ -35,8 +35,16 @@ Courses are taught in Spanish.
 - [Students](students/)
 
 **UACM**
+- Introduction to Software Engineering
 - [Programming Systems (Compilers)](https://manuelsotoromero.github.io/slt-pds/)
+- Introduction to Programming
 - Analysis of Algorithms
+- Discrete Mathematics
+- Object Oriented Programming
+- Programming Languages
+- Data Structures
+- Mobile Computing
+- Theory of Computation
 
 **UNAM**
 - [Programming Languages](https://manuelsotoromero.github.io/fc-ldp/)
