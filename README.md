@@ -27,7 +27,7 @@ email: manuel.soto@uacm.edu.mx
 
 ## Research Projects
 
-- [SAJA - Situated Algorithmic Justice Assessment](https://manu-msr.github.io/SAJA)
+- [SAJA - Situated Algorithmic Justice Assessment](https://manuelsotoromero.github.io/SAJA)
 
 ## Teaching
 Courses are taught in Spanish.
@@ -35,11 +35,11 @@ Courses are taught in Spanish.
 - [Students](students/)
 
 **UACM**
-- [Programming Systems (Compilers)](https://manu-msr.github.io/slt-pds/)
+- [Programming Systems (Compilers)](https://manuelsotoromero.github.io/slt-pds/)
 - Analysis of Algorithms
 
 **UNAM**
-- [Programming Languages](https://manu-msr.github.io/fc-ldp/)
+- [Programming Languages](https://manuelsotoromero.github.io/fc-ldp/)
 - Computational Logic
 - Semantics and Verification
 - Compilers
