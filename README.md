@@ -2,6 +2,7 @@
 
 <img src="https://avatars.githubusercontent.com/u/15841718?v=4" align="right" width="20%" height="58%" vspace=22 hspace=10>
 
+Full-Time Faculty Member (Teaching and Research)
 Universidad Autónoma de la Ciudad de México   
 Colegio de Ciencia y Tecnología   
 Academia de Informática   
@@ -40,7 +41,7 @@ Courses are taught in Spanish.
 - Introduction to Programming
 - Analysis of Algorithms
 - Discrete Mathematics
-- Object Oriented Programming
+- Object-Oriented Programming
 - Programming Languages
 - Data Structures
 - Mobile Computing
