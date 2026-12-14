@@ -33,26 +33,16 @@ email: manuel.soto@uacm.edu.mx
 ## Teaching
 Courses are taught in Spanish.
 
+- [Universidad Autónoma de la Ciudad de México (UACM)](https://uacm.edu.mx/sitios/directoriodocentes/Profesor.aspx?key=2026020466)   
+  B.Sc. in Software Engineering, College of Science and Tecnology.
+- [Universidad Nacional Autónoma de México (UNAM)](https://www.fciencias.unam.mx/directorio/74224)   
+  B.Sc. in Computer Science, Faculty of Sciences.
+
+**Teaching Resources**
 - [Students](students/)
+- Lecture Notes
 
-**UACM**
-- Introduction to Software Engineering
-- [Programming Systems (Compilers)](https://manuelsotoromero.github.io/slt-pds/)
-- Introduction to Programming
-- Analysis of Algorithms
-- Discrete Mathematics
-- Object-Oriented Programming
-- Programming Languages
-- Data Structures
-- Mobile Computing
-- Theory of Computation
 
-**UNAM**
-- [Programming Languages](https://manuelsotoromero.github.io/fc-ldp/)
-- Computational Logic
-- Semantics and Verification
-- Compilers
-- Declarative Programming
 
 ## Publications
 - [Google Scholar Profile](https://scholar.google.com/citations?user=keMLbZkAAAAJ)
