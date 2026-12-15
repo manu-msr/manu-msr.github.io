@@ -1,0 +1,22 @@
+title: Manuel Soto Romero
+description: Full-Time Faculty Member (Teaching and Research). Universidad Autónoma de la Ciudad de México.
+url: https://manuelsotoromero.github.io
+baseurl: ""
+lang: en
+theme: null
+
+markdown: kramdown
+kramdown:
+  input: GFM
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+
+exclude:
+  - /README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

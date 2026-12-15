@@ -1,3 +1,9 @@
+---
+title: Students
+description: Current Students and Former Students. Manuel Soto Romero.
+permalink: /students/
+---
+
 ## Current Students
 
 - Adrián Bonilla Ruiz
